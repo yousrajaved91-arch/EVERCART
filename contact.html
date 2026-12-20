@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us – GreenNest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<div class="pagehead"><div class="wrap"><h1>Contact Us</h1><p>We would love to hear from you</p></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="about" style="margin-bottom:30px">
+      <div class="box"><div>📍</div><h3>Address</h3><p>Larkana, Sindh, Pakistan</p></div>
+      <div class="box"><div>📞</div><h3>Phone / WhatsApp</h3><p>0300-1234567</p></div>
+      <div class="box"><div>📧</div><h3>Email</h3><p>hello@greennest.com</p></div>
+    </div>
+    <form onsubmit="sendContact(event)">
+      <input placeholder="Your name" required>
+      <input type="email" placeholder="Your email" required>
+      <textarea rows="4" placeholder="How can we help you?" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+      <p class="msg" id="cMsg"></p>
+    </form>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="script.js"></script>
+<script>initStatic('Contact Us');</script>
+</body>
+</html>
