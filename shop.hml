@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop – GreenNest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<div class="pagehead"><div class="wrap"><h1 id="pTitle">Shop</h1><p>Find everything you need</p></div></div>
+
+<section>
+  <div class="wrap">
+    <div class="filters">
+      <input id="fSearch" placeholder="Search products...">
+      <select id="fCat"><option value="">All Categories</option></select>
+      <select id="fPrice">
+        <option value="">All Prices</option>
+        <option value="u2">Under Rs. 2,000</option>
+        <option value="m">Rs. 2,000 – 5,000</option>
+        <option value="o">Over Rs. 5,000</option>
+      </select>
+      <select id="fSort"><option value="">Sort by</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select>
+    </div>
+    <p id="count" style="color:var(--muted);margin-bottom:12px"></p>
+    <div class="products" id="shopList"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="script.js"></script>
+<script>initShop();</script>
+</body>
+</html>
