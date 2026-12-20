@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreenNest – Online Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <small>New Season Collection</small>
+      <h1>Fresh finds for <em>every home</em></h1>
+      <p>Shop fashion, electronics, beauty, kitchen and grocery essentials at great prices, delivered to your door.</p>
+      <a class="btn gold" href="shop.html">Shop Now</a>
+      <a class="btn light" href="offers.html">Special Offers</a>
+    </div>
+    <div class="art">🛍️🌿</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="perks">
+    <div class="perk">🚚 Free Delivery<span>On orders above Rs. 3,000</span></div>
+    <div class="perk">🔒 Secure Payment<span>Safe and easy checkout</span></div>
+    <div class="perk">↩️ Easy Returns<span>7 days return policy</span></div>
+    <div class="perk">💬 24/7 Support<span>We are here to help</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="title"><div><h2>Popular Categories</h2><p>Click a category to see its products</p></div></div>
+    <div class="cats" id="catList"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="title"><div><h2>Explore Our Store</h2><p>Pick what you are looking for</p></div></div>
+    <div class="three">
+      <a class="big a" href="shop.html?filter=new">🆕 New Arrivals<small>Just landed in our store</small></a>
+      <a class="big b" href="shop.html?filter=best">⭐ Best Sellers<small>Our most loved products</small></a>
+      <a class="big c" href="offers.html">🔥 Special Offers<small>Up to 30% OFF today</small></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title"><div><h2>Featured Products</h2></div><a class="btn small light" href="shop.html">View All</a></div>
+    <div class="products" id="featList"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="script.js"></script>
+<script>initHome();</script>
+</body>
+</html>
